@@ -34,7 +34,7 @@ For an in-depth analysis of the reasons for building DXOS, check out the `DXOS W
 
 ## Protocols and SDK
 
-- [Protocols](https://github.com/dxos/protocols/blob/main/docs/content/getting-started.md).
+- [Protocols](https://github.com/dxos/protocols/blob/main/docs/content/getting-started.md)
 - [SDK](https://dxos-docs.netlify.app/sdk/getting-started/)
 
 ## Braneframe
