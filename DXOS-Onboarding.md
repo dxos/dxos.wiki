@@ -40,9 +40,13 @@ How to build apps utilizing the DXOS infrasturture.
 
 ## Braneframe
 
+_The Braneframe app is an example of a distributed app that can be built on the functionality provided by DXOS infrastructure. _
+
 - [Braneframe readme](https://github.com/dxos/braneframe/blob/main/docs/content/getting-started.md)
 
 ## The Wallet
+
+_The Wallet is a browser extension that allows basic usage of the infrastructure similar to DXOS CLI via graphical interface._  
 
 `[The wallet development is in its infancy. But we can start pointing to it.]`
 
