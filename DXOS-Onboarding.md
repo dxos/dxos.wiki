@@ -23,18 +23,15 @@ For an in-depth analysis of the reasons for building DXOS, check out the `DXOS W
     - [cli-signal](https://github.com/dxos/cli/blob/main/packages/cli-signal/README.md) [`DOCS MISSING`]
     - [cli-wns](https://github.com/dxos/cli/blob/main/packages/cli-wns/README.md)
 
+---
+
+# Building apps
+
+How to build apps utilizing the DXOS infrasturture.
+
 ## Tutorial
 
 [Tutorial docs](https://dxos-docs.netlify.app/sdk/tutorial/introduction/) and the [Tutorial repo](https://github.com/dxos/tutorials).
-
-## The DXNS
-
-- [Current DXNS on Comsos](https://github.com/dxos/dxns)
-- [Experimental DXNS on Polkadot](https://github.com/dxos/dot)
-
-## The Kube network
-
-[Kube Readme](https://github.com/dxos/kube) and [Kube Docs](https://dxos-docs.netlify.app/kube/).
 
 ## Protocols and SDK
 
@@ -50,3 +47,18 @@ For an in-depth analysis of the reasons for building DXOS, check out the `DXOS W
 `[The wallet development is in its infancy. But we can start pointing to it.]`
 
 [Wallet Readme](https://github.com/dxos/protocols/tree/main/packages/wallet/extension).
+
+---
+
+# Running infrastructure
+
+How to run the infrastructure of the DXOS.
+
+## The DXNS
+
+- [Current DXNS on Comsos](https://github.com/dxos/dxns)
+- [Experimental DXNS on Polkadot](https://github.com/dxos/dot)
+
+## The Kube network
+
+[Kube Readme](https://github.com/dxos/kube) and [Kube Docs](https://dxos-docs.netlify.app/kube/).
