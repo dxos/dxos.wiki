@@ -23,6 +23,10 @@ For an in-depth analysis of the reasons for building DXOS, check out the `DXOS W
     - [cli-signal](https://github.com/dxos/cli/blob/main/packages/cli-signal/README.md) [`DOCS MISSING`]
     - [cli-wns](https://github.com/dxos/cli/blob/main/packages/cli-wns/README.md)
 
+## Tutorial
+
+[Tutorial docs](https://dxos-docs.netlify.app/sdk/tutorial/introduction/) and the [Tutorial repo](https://github.com/dxos/tutorials).
+
 ## The DXNS
 
 - [Current DXNS on Comsos](https://github.com/dxos/dxns)
@@ -40,10 +44,6 @@ For an in-depth analysis of the reasons for building DXOS, check out the `DXOS W
 ## Braneframe
 
 - [Braneframe readme](https://github.com/dxos/braneframe/blob/main/docs/content/getting-started.md)
-
-## Tutorial
-
-[Tutorial docs](https://dxos-docs.netlify.app/sdk/tutorial/introduction/) and the [Tutorial repo](https://github.com/dxos/tutorials).
 
 ## The Wallet
 
