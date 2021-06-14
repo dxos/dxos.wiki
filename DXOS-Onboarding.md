@@ -40,7 +40,7 @@ How to build apps utilizing the DXOS infrasturture.
 
 ## Braneframe
 
-_The Braneframe app is an example of a distributed app that can be built on the functionality provided by DXOS infrastructure._
+_The Braneframe app is an example of a distributed app that can be built on on top the functionality provided by DXOS infrastructure._
 
 - [Braneframe readme](https://github.com/dxos/braneframe/blob/main/docs/content/getting-started.md)
 
