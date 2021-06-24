@@ -33,6 +33,10 @@ How to build apps utilizing the DXOS infrasturture.
 
 [Tutorial docs](https://dxos-docs.netlify.app/sdk/tutorial/introduction/) and the [Tutorial repo](https://github.com/dxos/tutorials).
 
+### Config
+
+[DXOS config](https://github.com/dxos/config)
+
 ## Protocols and SDK
 
 - [Protocols](https://github.com/dxos/protocols/blob/main/docs/content/getting-started.md)
